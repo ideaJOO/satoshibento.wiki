@@ -89,6 +89,6 @@ _SatoshiBento is a service that utilizes the bitcoin network._
 ***
 ## Contact 
 * Email: nerd@satoshibento.io
-* Github(issue) : https://github.com/ideaJOO/satoshibento/issues
+* Github(issue) : https://github.com/ideajoo/satoshibento/issues
 
 
